@@ -16,13 +16,18 @@ The Yamanote line is Tokyo's most famous train line, instantly recognizable by i
 
 ## 🎨 Color Palette
 
-The theme uses an authentic Yamanote-inspired color palette:
+This theme combines **Monokai Dimmed** syntax colors with **Yamanote green** highlights:
 
-- **#2ec530** - Yamanote Green (accent color for status bar, cursor, active elements)
-- **#090808** - Near Black (activity bar)
-- **#0f0f0f** - Deep Black (editor background)
-- **#1a1a1a** - Dark Gray (sidebar, panels)
-- **#ec701d** - Warning Orange (from train destination signs)
+**Yamanote Accents:**
+- **#3fb950** - Yamanote Green (status bar, cursor, active elements, highlights)
+
+**Monokai Dimmed Syntax:**
+- **#9AA83A** - Strings (olive green)
+- **#CE6700** - Functions (orange)
+- **#9B0000** - Classes (dark red)
+- **#6089B4** - Numbers & Variables (blue)
+- **#9872A2** - Keywords (purple)
+- **#9A9B99** - Comments (gray)
 
 ## 📸 Screenshots
 
@@ -31,24 +36,37 @@ _Screenshots coming soon! Try the theme to see it in action._
 
 ## 🚀 Installation
 
-### From VS Code
+### Local Installation (Recommended)
 
-1. Open **Extensions** sidebar (Ctrl/Cmd+Shift+X)
-2. Search for "Yamanote Theme"
-3. Click **Install**
-4. Open **Command Palette** (Ctrl/Cmd+Shift+P)
-5. Type "Color Theme" and select **Preferences: Color Theme**
-6. Choose **Yamanote Dark**
+1. **Clone the repository**
+   ```bash
+   git clone https://github.com/yamanote1138/yamanote-vscode-theme.git
+   cd yamanote-vscode-theme
+   ```
 
-### Manual Installation
+2. **Copy to VS Code extensions directory**
+   ```bash
+   # macOS/Linux
+   cp -r . ~/.vscode/extensions/yamanote-theme-0.0.1
 
-1. Clone this repository
-2. Copy the folder to your VS Code extensions directory:
-   - **Windows**: `%USERPROFILE%\.vscode\extensions`
-   - **macOS**: `~/.vscode/extensions`
-   - **Linux**: `~/.vscode/extensions`
-3. Restart VS Code
-4. Select the theme (see step 4-6 above)
+   # Windows (PowerShell)
+   Copy-Item -Recurse -Path . -Destination "$env:USERPROFILE\.vscode\extensions\yamanote-theme-0.0.1"
+   ```
+
+3. **Restart VS Code**
+
+4. **Activate the theme**
+   - Open **Command Palette** (Ctrl/Cmd+Shift+P)
+   - Type "Color Theme" and select **Preferences: Color Theme**
+   - Choose **Yamanote Dark**
+
+### Alternative: Development Mode
+
+1. Clone and open the repository in VS Code
+2. Press **F5** to launch Extension Development Host
+3. The theme will be available in the new window
+
+> **Note:** Want to publish to VS Code Marketplace? See [docs/Publishing.md](docs/Publishing.md) for instructions.
 
 ## 🎯 Features
 
@@ -88,9 +106,9 @@ MIT License - see [LICENSE](LICENSE) for details
 
 ## 💚 Credits
 
-Inspired by Tokyo's Yamanote line and the vibrant energy of Japan's capital city.
-
-Color palette based on the authentic Yamanote train line colors.
+- Inspired by **Tokyo's Yamanote line** and the vibrant energy of Japan's capital city
+- Based on **Monokai Dimmed** color scheme with Yamanote green accents
+- Yamanote green from the authentic train line color palette
 
 ---
 
