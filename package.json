@@ -1,0 +1,40 @@
+{
+  "name": "yamanote-theme",
+  "displayName": "Yamanote Theme",
+  "description": "A dark theme with vibrant green accents inspired by Tokyo's iconic Yamanote train line",
+  "version": "0.0.1",
+  "publisher": "yamanote",
+  "engines": {
+    "vscode": "^1.17.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "keywords": [
+    "theme",
+    "dark",
+    "green",
+    "tokyo",
+    "yamanote",
+    "train",
+    "japan"
+  ],
+  "galleryBanner": {
+    "color": "#090808",
+    "theme": "dark"
+  },
+  "contributes": {
+    "themes": [
+      {
+        "label": "Yamanote Dark",
+        "uiTheme": "vs-dark",
+        "path": "./themes/yamanote-dark-color-theme.json"
+      }
+    ]
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yamanote/yamanote-vscode-theme"
+  },
+  "license": "MIT"
+}
